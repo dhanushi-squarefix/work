@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squarefix Media work</title>
+<meta name="claude:search" content="Portfolio and case studies for a small digital marketing team: results from paid ads, SEO, social media, content and websites, a gallery of design, web and video work, services, how the team works and contact details. Clean white studio layout with a mosaic of square work tiles and red result figures.">
+<meta name="description" content="Squarefix Media: one small team for paid ads, SEO, social media, content and websites. Case studies with real numbers, and the work behind them.">
+<meta property="og:title" content="Squarefix Media: our work and results">
+<meta property="og:description" content="12.5X ROAS on Meta, cost per lead down 46%, 3,500+ course enrollments. Case studies and the work behind them.">
+<meta property="og:image" content="img/social-skincare.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident studio book: few words, real numbers, real work
+   IDEA the name made literal: a wall of square tiles, each one a piece of work or a result
+   PICTURE mosaic of real creatives, sites and films with red result squares set among them
+   COLOUR white ground, near-black ink, concrete grey planes, one signal red for results; night #111
+   TYPE Hanken Grotesk 800 for headings and figures, Hanken Grotesk 400 to 600 for text
+   LAYOUT title row across the top, mosaic full width beneath; phone stacks title, mosaic, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111214,#f2f2ef);--soft:light-dark(#55585e,#a9aaa6);--plane:light-dark(#efefec,#1b1b1a);--line:light-dark(#dcdcd8,#2c2c2a);--red:light-dark(#e2302a,#ff5a4e);--onred:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px;letter-spacing:-.01em;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.plane{background:var(--plane)}
+.soft{color:var(--soft)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 48px;align-items:end;margin-bottom:32px}
+.intro p{max-width:60ch}
+.nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.01em}
+.logo i{display:grid;grid-template-columns:1fr 1fr;gap:2px;width:22px;height:22px}
+.logo i b{background:var(--ink)}.logo i b:nth-child(2){background:var(--red)}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+.nav nav a{text-decoration:none;font-size:15px;font-weight:500}
+.nav nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:4px;background:var(--ink);color:var(--bg)!important;font-weight:600;text-decoration:none;border:1px solid var(--ink);white-space:nowrap}
+.btn:hover{background:var(--red);border-color:var(--red);color:var(--onred)!important}
+.btn.line{background:transparent;color:var(--ink)!important}
+.btn.line:hover{border-color:var(--red);color:var(--red)!important;background:transparent}
+.btn.sm{min-height:38px;padding:0 14px;font-size:14px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+/* hero */
+.hero{padding-bottom:0}
+.htop{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.htop .lede{font-size:18px;color:var(--soft);max-width:52ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.kick{font-weight:600;color:var(--red);margin-bottom:14px}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:clamp(28px,4vw,48px)}
+.mosaic>*{aspect-ratio:1;overflow:hidden;background:var(--plane)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .w2{grid-column:span 2;aspect-ratio:auto}
+.res{background:var(--red)!important;color:var(--onred);padding:clamp(10px,1.4vw,20px);display:flex;flex-direction:column;justify-content:space-between}
+.res b{font-size:clamp(26px,3.4vw,48px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.res span{font-size:clamp(13px,1.1vw,15px);line-height:1.3;font-weight:500}
+.res.ink{background:var(--ink)!important;color:var(--bg)}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:0;border-top:1px solid var(--line)}
+.nums div{padding:22px 18px 4px 0;border-right:1px solid var(--line);padding-left:18px}
+.nums div:first-child{padding-left:0}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.nums span{color:var(--soft);font-size:15px}
+/* cases */
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0;padding-top:0}
+.tag{font-size:14px;color:var(--soft);font-weight:500;margin-bottom:10px}
+.case h3{font-size:clamp(22px,2.4vw,30px);line-height:1.1;letter-spacing:-.02em}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:6px;margin:20px 0}
+.stats div{background:var(--plane);padding:14px}
+.stats b{display:block;font-size:clamp(22px,2.2vw,28px);font-weight:800;letter-spacing:-.02em;color:var(--red);white-space:nowrap}
+.stats span{font-size:14px;color:var(--soft);line-height:1.3;display:block}
+.plane .stats div{background:var(--bg)}
+.cd{display:grid;gap:14px}
+.cd h4{margin:0 0 4px;font-size:15px}
+ul{margin:0;padding-left:18px}li{margin:4px 0}
+.lesson{border-left:3px solid var(--red);padding-left:12px;font-weight:600}
+.pics{display:grid;gap:6px;align-content:start}
+.pics img{width:100%;border:1px solid var(--line);cursor:zoom-in}
+.pics figcaption{font-size:13px;color:var(--soft);margin-top:4px}
+.pics figure{margin:0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px);border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px)}
+.grid2 .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* gallery */
+.ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin:40px 0 14px}
+.ghead:first-of-type{margin-top:0}
+.ghead p{color:var(--soft);font-size:15px}
+.g{display:grid;gap:6px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g button{all:unset;cursor:zoom-in;display:block;position:relative;background:var(--plane);overflow:hidden}
+.g button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.g img{width:100%;height:100%;object-fit:contain;aspect-ratio:16/9;transition:transform .3s}
+.g.logos img{aspect-ratio:2.1/1}
+.g button:hover img{transform:scale(1.03)}
+.g small{position:absolute;left:8px;bottom:8px;background:var(--bg);color:var(--ink);font-size:13px;font-weight:600;padding:3px 8px}
+@media(prefers-reduced-motion:reduce){.g img{transition:none}.g button:hover img{transform:none}}
+/* services, how */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.svc div{padding:22px 22px 22px 0;border-bottom:1px solid var(--line)}
+.svc b{display:block;font-size:18px;margin-bottom:4px}
+.svc span{color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{margin:0;background:var(--bg);padding:16px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;background:var(--red);color:var(--onred);font-weight:800;margin-bottom:12px}
+.steps b{display:block}.steps span{font-size:15px;color:var(--soft)}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:28px}
+.team div{background:var(--plane);padding:18px}
+.team b{display:block;font-size:17px}.team span{color:var(--soft);font-size:15px}
+/* contact */
+.contact{background:var(--ink);color:var(--bg)}
+.contact .soft{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px 64px;align-items:start}
+.cards{display:grid;gap:6px}
+.cards a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;background:color-mix(in srgb,var(--bg) 8%,var(--ink));text-decoration:none;color:var(--bg)}
+.cards a:hover{background:var(--red);color:var(--onred)}
+.cards span{font-size:14px;opacity:.75;display:block}
+.cards strong{font-size:clamp(17px,1.8vw,20px);overflow-wrap:anywhere}
+.cards em{font-style:normal;font-weight:800;font-size:22px}
+.cards a.main{background:var(--red);color:var(--onred)}
+.cards a.main:hover{background:var(--bg);color:var(--ink)}
+.foot{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+/* lightbox */
+dialog{border:0;padding:0;max-width:min(1200px,94vw);max-height:92vh;background:transparent}
+dialog::backdrop{background:rgba(10,10,10,.86)}
+dialog img{max-height:84vh;width:auto;margin:0 auto}
+dialog p{color:#fff;text-align:center;margin-top:8px;font-size:15px}
+dialog button{position:fixed;top:14px;right:14px;min-width:44px;min-height:44px;border:0;background:#fff;color:#111;font:800 20px/1 inherit;cursor:pointer}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.mosaic{grid-template-columns:repeat(4,minmax(0,1fr))}.mosaic .hide-md{display:none}}
+@media(max-width:820px){.htop,.intro,.case,.cgrid,.grid2{grid-template-columns:minmax(0,1fr)}.svc,.team{grid-template-columns:repeat(2,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.nav nav a:not(.btn){display:none}.mosaic{grid-template-columns:repeat(3,minmax(0,1fr))}.mosaic .hide-sm{display:none}.svc,.team,.steps{grid-template-columns:minmax(0,1fr)}.grid2 .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{border-right:0;padding-left:0;border-bottom:1px solid var(--line);padding-bottom:14px}.pics{grid-template-columns:minmax(0,1fr)}}
+@media print{.nav,dialog{display:none!important}.band{padding:28px 0}.case,.grid2,.g,.svc,.team,.steps{break-inside:avoid}body{font-size:13px}.contact{-webkit-print-color-adjust:exact;print-color-adjust:exact}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="nav">
+ <a class="logo" href="#top"><i><b></b><b></b><b></b><b></b></i>Squarefix Media</a>
+ <nav><a href="#results">Results</a><a href="#work">Work</a><a href="#services">Services</a><a href="#how">How we work</a><a class="btn sm" href="#contact">Get a free plan</a></nav>
+</header>
+
+<section class="band hero" id="top"><div class="wrap">
+ <div class="htop">
+  <div><p class="kick">Digital marketing team · India, the UAE and beyond</p>
+   <h1>Ads, content, SEO and websites, judged by the leads and sales they bring</h1></div>
+  <div><p class="lede">Squarefix Media is a small growth team. One crew plans, designs, builds and runs your marketing, and reports in plain numbers every week. Below are our results and the work behind them.</p>
+   <p class="acts"><a class="btn" href="#results">See the case studies</a><a class="btn line" href="https://wa.me/919462810400">WhatsApp us</a></p></div>
+ </div>
+ <div class="mosaic" aria-label="A selection of our work and results">
+  <div><img src="img/social-skincare.jpg" alt="Skincare product social posts"></div>
+  <div class="res"><b>12.5X</b><span>return on Meta ads</span></div>
+  <div><img src="img/web-decor.jpg" alt="Home decor online store homepage"></div>
+  <div class="hide-sm"><img src="img/social-edtech.jpg" alt="Animation course ad creatives" style="object-position:100% 50%"></div>
+  <div class="hide-md"><img src="img/print-brochure.jpg" alt="Hospital brochure design" style="object-position:0 50%"></div>
+  <div class="res ink hide-md"><b>3,500+</b><span>course enrollments in a year</span></div>
+  <div class="hide-sm"><img src="img/logo-academy.jpg" alt="Academy logo design"></div>
+  <div class="hide-md"><img src="img/social-fashion.jpg" alt="Fashion brand social posts" style="object-position:0 50%"></div>
+  <div class="res"><b>−46%</b><span>cost per lead</span></div>
+  <div><img src="img/social-sports.jpg" alt="Sports club match graphics" style="object-position:100% 50%"></div>
+  <div class="hide-md"><img src="img/web-skincare.jpg" alt="Skincare online store"></div>
+  <div><img src="img/video-explainer.jpg" alt="Explainer video still"></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="nums">
+  <div><b>12.5X</b><span>best return on ad spend</span></div>
+  <div><b>13,000+</b><span>qualified leads generated</span></div>
+  <div><b>3,200+</b><span>online sales generated</span></div>
+  <div><b>500+</b><span>videos and content pieces</span></div>
+  <div><b>80+</b><span>websites delivered</span></div>
+ </div>
+</div></section>
+
+<section class="band plane" id="results"><div class="wrap">
+ <div class="intro"><h2>Case studies</h2><p class="soft">Six clients, from ecommerce to education to healthcare. We keep client names private, so each one is described by what they do. Every figure comes from the client's own dashboards.</p></div>
+
+ <article class="case" id="bc">
+  <div>
+   <p class="tag">Serviced offices and coworking · Abu Dhabi, UAE · 3 months</p>
+   <h3>Cost per lead down 46% and Google clicks up 843%</h3>
+   <div class="stats"><div><b>−46%</b><span>Meta cost per lead</span></div><div><b>+843%</b><span>Google search clicks</span></div><div><b>55% → 11%</b><span>leads below the client's minimum budget</span></div></div>
+   <div class="cd">
+    <div><h4>The problem</h4><p>Over half the leads could not afford the offices. Google ads were blocked by a policy flag, three branches shared one landing page, and the site barely showed in search.</p></div>
+    <div><h4>What we did</h4><ul><li>Rebuilt the Meta lead ads and added a budget question to the form.</li><li>Cleared the Google ads block and launched Search ads with call, form and WhatsApp tracking.</li><li>Built a page per branch, verified three Google Business Profiles, launched ChatGPT ads and ran the social accounts.</li></ul></div>
+   </div>
+  </div>
+  <div>
+   <div class="stats"><div><b>+1,725%</b><span>Google impressions</span></div><div><b>+447%</b><span>visitors from Google</span></div><div><b>+833%</b><span>visitors from ChatGPT</span></div><div><b>+133%</b><span>social media followers</span></div></div>
+   <p class="lesson">Cheaper leads came from a better campaign structure. Better leads came from asking the right question on the form.</p>
+  </div>
+ </article>
+
+ <article class="case" id="ecom">
+  <div>
+   <p class="tag">Handcrafted home decor · Ecommerce, India · 3+ years</p>
+   <h3>2,000+ orders and ₹2.8 crore in sales at 12.5X return on Meta ads</h3>
+   <div class="stats"><div><b>12.5X</b><span>blended return on Meta ad spend</span></div><div><b>2,000+</b><span>orders in two years</span></div><div><b>39–57%</b><span>lower cost per purchase than the category average</span></div></div>
+   <div class="cd">
+    <div><h4>The problem</h4><p>Grow profitable sales in a crowded home decor market, and keep the cost per sale low as the budget went up.</p></div>
+    <div><h4>What we did</h4><ul><li>Designed the brand and built the Shopify store.</li><li>Ran a full-funnel Meta strategy with new creatives tested every week and retargeting for past visitors.</li><li>Moved budget only to the campaigns the data backed.</li></ul></div>
+    <p class="lesson">Growth came from steady creative testing, not one winning ad.</p>
+   </div>
+  </div>
+  <div class="pics">
+   <figure><img src="img/result-ecom-photo.jpg" alt="Product photo for the home decor store" loading="lazy"></figure>
+   <figure><img src="img/result-ecom-dash.jpg" alt="Store dashboard showing ₹2.8 crore in total sales" loading="lazy"><figcaption>From the store's own dashboard. ₹2.8 crore is about US$310K.</figcaption></figure>
+  </div>
+ </article>
+
+ <article class="case" id="course">
+  <div>
+   <p class="tag">Online courses in motion design · E-learning, India · 1 year</p>
+   <h3>3,500+ course enrollments in one year</h3>
+   <div class="stats"><div><b>3,500+</b><span>enrollments in 12 months</span></div><div><b>4.2X</b><span>blended return on Meta ads</span></div><div><b>2% → 3.4%</b><span>website conversion rate</span></div></div>
+   <div class="cd">
+    <div><h4>The problem</h4><p>Build a lead system that could grow without losing lead quality or ad efficiency.</p></div>
+    <div><h4>What we did</h4><ul><li>Designed and built the course website.</li><li>Ran Meta lead campaigns with creatives made to convert.</li><li>Refined the audiences and tuned the campaigns every week.</li></ul></div>
+    <p class="lesson">Good leads come from a clear offer, a targeted message and weekly tuning.</p>
+   </div>
+  </div>
+  <div class="pics">
+   <figure><img src="img/result-course-chart.jpg" alt="Sales chart showing ₹26.5 lakh in course sales" loading="lazy"><figcaption>Course sales over the campaign period: ₹26.5 lakh, about US$29K.</figcaption></figure>
+   <figure><img src="img/social-edtech.jpg" alt="Ad creatives for animation courses" loading="lazy"><figcaption>Ad creatives for animation and VFX courses.</figcaption></figure>
+  </div>
+ </article>
+
+ <div class="grid2">
+  <article id="schools">
+   <p class="tag">Two CBSE schools · Dubai and Abu Dhabi · 3 months</p>
+   <h3>A clean SEO base that Google and ChatGPT can trust</h3>
+   <div class="stats"><div><b>2</b><span>campuses audited and fixed</span></div><div><b>2,000+</b><span>students at the larger campus</span></div><div><b>6</b><span>audit areas, technical to AI search</span></div></div>
+   <p>Technical errors and about 25 blog posts competing for the same searches held both schools back. We fixed the headings, canonical tags, meta descriptions and duplicate pages, caught a tour form that stopped at Grade 8, wrote homepage copy and FAQs that AI tools can quote, and matched every listing to one address.</p>
+  </article>
+  <article id="music">
+   <p class="tag">Music artist · Content and social media · 2 years</p>
+   <h3>120K+ monthly listeners and an official release on a major label's channel</h3>
+   <div class="stats"><div><b>120K+</b><span>monthly listeners</span></div><div><b>10K+</b><span>Instagram followers</span></div><div><b>100+</b><span>live show reels</span></div></div>
+   <p>We built the content plan, ran video production from start to finish, produced music videos and managed the artist's social media and website. Steady storytelling and premium visuals built an audience that keeps coming back.</p>
+  </article>
+  <article id="health">
+   <p class="tag">Health and fertility brand · Content production</p>
+   <h3>250+ videos that explain a sensitive subject simply</h3>
+   <div class="stats"><div><b>250+</b><span>videos produced</span></div><div><b>120+</b><span>reels delivered</span></div><div><b>10+</b><span>animated explainers</span></div></div>
+   <p>We produced graphics, promotional videos, motion graphics and 30+ YouTube videos, and kept one visual style on every platform. In healthcare, clear visuals and trust come before reach.</p>
+  </article>
+  <article>
+   <p class="tag">And more</p>
+   <h3>Brands we've worked with since 2022</h3>
+   <p style="margin-top:14px">Hospitals, nursing colleges, schools and academies, an NGO, skincare and fashion brands, real estate in Spain, a media company, sports clubs, churches and recording artists, in India, the UAE, the UK and Spain. You'll see some of that work below.</p>
+  </article>
+ </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+ <div class="intro"><h2>The work</h2><p class="soft">A selection of the ads, social posts, websites, films and brand identities we've made. Click any piece to see it larger.</p></div>
+
+ <div class="ghead"><h3>Social media and ad creatives</h3><p>Posts, carousels and ads for brands, colleges and clubs</p></div>
+ <div class="g g3">
+  <button data-c="Skincare brand: product posts"><img src="img/social-skincare.jpg" alt="Skincare product posts" loading="lazy"><small>Skincare</small></button>
+  <button data-c="Fashion brand: campaign posts"><img src="img/social-fashion.jpg" alt="Fashion campaign posts" loading="lazy"><small>Fashion</small></button>
+  <button data-c="Animation and VFX courses: ad creatives"><img src="img/social-edtech.jpg" alt="Course ad creatives" loading="lazy"><small>Education</small></button>
+  <button data-c="College admissions: ad creatives"><img src="img/social-college.jpg" alt="College admission ads" loading="lazy"><small>Colleges</small></button>
+  <button data-c="Sports club: match day graphics"><img src="img/social-sports.jpg" alt="Sports match graphics" loading="lazy"><small>Sports</small></button>
+  <button data-c="Church ministry: event and series creatives"><img src="img/social-ministry.jpg" alt="Ministry event creatives" loading="lazy"><small>Events</small></button>
+ </div>
+
+ <div class="ghead"><h3>Websites and online stores</h3><p>Shopify, WordPress, Webflow and Wix, built to sell</p></div>
+ <div class="g g3">
+  <button data-c="Home decor online store, built on Shopify"><img src="img/web-decor.jpg" alt="Home decor store homepage" loading="lazy"><small>Ecommerce</small></button>
+  <button data-c="Skincare online store"><img src="img/web-skincare.jpg" alt="Skincare store page" loading="lazy"><small>Ecommerce</small></button>
+  <button data-c="Hospital website"><img src="img/web-hospital.jpg" alt="Hospital website section" loading="lazy"><small>Healthcare</small></button>
+ </div>
+
+ <div class="ghead"><h3>Video production</h3><p>Ad films, explainers and music videos</p></div>
+ <div class="g g3">
+  <button data-c="Ad film for a real estate developer"><img src="img/video-ad.jpg" alt="Real estate ad film still" loading="lazy"><small>Ad film</small></button>
+  <button data-c="Explainer video for children"><img src="img/video-explainer.jpg" alt="Explainer video still" loading="lazy"><small>Explainer</small></button>
+  <button data-c="Music cover video"><img src="img/video-cover.jpg" alt="Music cover video still" loading="lazy"><small>Music</small></button>
+ </div>
+
+ <div class="ghead"><h3>Brand identities</h3><p>Each mark starts from an idea, written above the logo</p></div>
+ <div class="g g4 logos">
+  <button data-c="Academy: wings and an open book for a school"><img src="img/logo-academy.jpg" alt="Academy logo" loading="lazy"></button>
+  <button data-c="Luxury clothing brand"><img src="img/logo-fashion.jpg" alt="Clothing brand logo" loading="lazy"></button>
+  <button data-c="Real estate agency in Spain"><img src="img/logo-realestate.jpg" alt="Real estate logo" loading="lazy"></button>
+  <button data-c="Shelter for women and children"><img src="img/logo-ngo.jpg" alt="NGO logo" loading="lazy"></button>
+  <button data-c="Web and media company"><img src="img/logo-media.jpg" alt="Media company logo" loading="lazy"></button>
+  <button data-c="Music school"><img src="img/logo-music.jpg" alt="Music school logo" loading="lazy"></button>
+  <button data-c="UK workplace software company"><img src="img/logo-saas.jpg" alt="Software company logo" loading="lazy"></button>
+  <button data-c="Hospital report and brochure"><img src="img/print-brochure.jpg" alt="Hospital brochure" loading="lazy"><small>Print</small></button>
+ </div>
+</div></section>
+
+<section class="band plane" id="services"><div class="wrap">
+ <div class="intro"><h2>What we do</h2><p class="soft">Most clients start with two or three of these and add more as the results come in.</p></div>
+ <div class="svc">
+  <div><b>Paid ads</b><span>Meta, Google, Pinterest and ChatGPT campaigns, with tracking on every lead and sale.</span></div>
+  <div><b>SEO and AI search</b><span>Technical, local and content SEO, plus pages that Google's AI and ChatGPT can quote.</span></div>
+  <div><b>Social media management</b><span>Content calendar, posting, community replies and a monthly report.</span></div>
+  <div><b>Content and video</b><span>Reels, ad films, explainers, motion graphics and photo shoots.</span></div>
+  <div><b>Websites and stores</b><span>Shopify, WordPress, Webflow and Wix sites and landing pages built to convert.</span></div>
+  <div><b>Branding and design</b><span>Logos, brand identities, brochures and creative systems.</span></div>
+ </div>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+ <div class="intro"><h2>How we work</h2><p class="soft">The same six steps for every client, so each part feeds the next. We take on only a few clients at a time, ones we're confident we can get results for.</p></div>
+ <ol class="steps plane" style="padding:6px">
+  <li><b>Research</b><span>Audit your accounts, audience and competitors.</span></li>
+  <li><b>Plan</b><span>Agree the message, the offer and the numbers to hit.</span></li>
+  <li><b>Create</b><span>Make the ads, posts, videos and landing pages.</span></li>
+  <li><b>Launch</b><span>Go live with tracking on every lead and sale.</span></li>
+  <li><b>Improve</b><span>Test creatives and audiences every week.</span></li>
+  <li><b>Scale</b><span>Move budget to what works and repeat.</span></li>
+ </ol>
+ <div class="svc" style="margin-top:36px">
+  <div><b>Targets agreed up front</b><span>We agree the numbers that matter before any money is spent.</span></div>
+  <div><b>A report every week</b><span>Plain numbers and what we will change next.</span></div>
+  <div><b>Calls in your hours</b><span>Wherever you are, including the whole UAE working day.</span></div>
+  <div><b>You own everything</b><span>Ad accounts, websites, files and data stay in your name.</span></div>
+  <div><b>90 days, then monthly</b><span>A 90-day start, then month to month with no lock-in.</span></div>
+  <div><b>A free plan first</b><span>See what we'd change before you decide anything.</span></div>
+ </div>
+ <h3 style="margin-top:48px">The team</h3>
+ <div class="team">
+  <div><b>Founder</b><span>Brand and web design since 2016. Leads every client.</span></div>
+  <div><b>Performance marketing</b><span>8+ years running Meta and Google ads and content.</span></div>
+  <div><b>SEO and content</b><span>8+ years of technical, local and content SEO.</span></div>
+  <div><b>UI and UX design</b><span>5+ years designing sites and stores that convert.</span></div>
+  <div><b>Visual design</b><span>Social creatives, print and brand identities.</span></div>
+  <div><b>Client growth</b><span>Digital marketing, SEO and B2B lead generation.</span></div>
+ </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap cgrid">
+ <div>
+  <h2>Want a plan for your brand?</h2>
+  <p class="soft" style="margin-top:16px;font-size:18px;max-width:46ch">Tell us what you sell and what you want more of. We'll send a short plan showing what we'd change first and the results to expect. It's free, with no commitment.</p>
+ </div>
+ <div class="cards">
+  <a class="main" href="https://wa.me/919462810400"><div><span>WhatsApp Dhanushi</span><strong>+91 94628 10400</strong></div><em>→</em></a>
+  <a href="mailto:dhanushi@squarefix.me"><div><span>Email</span><strong>dhanushi@squarefix.me</strong></div><em>→</em></a>
+  <a href="tel:+919462810400"><div><span>Call</span><strong>+91 94628 10400</strong></div><em>→</em></a>
+  <a id="book" href="#" hidden><div><span>Book a call</span><strong>Pick a time that suits you</strong></div><em>→</em></a>
+ </div>
+</div></section>
+
+<footer class="foot"><div class="wrap"><p>Squarefix Media · Nagpur, India · Working with brands since 2022</p><p>Figures come from client dashboards and our own records. Rupee amounts are converted at about ₹90 to US$1.</p></div></footer>
+
+<dialog id="lb"><button type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
+
+<script>
+{
+ // Set this to the booking link (for example a Calendly link) to show the "Book a call" card.
+ const BOOKING = '';
+ const book = document.getElementById('book');
+ if (BOOKING) { book.href = BOOKING; book.hidden = false; }
+
+ const lb = document.getElementById('lb');
+ const big = lb.querySelector('img'), cap = lb.querySelector('p');
+ const open = (src, alt, text) => { big.src = src; big.alt = alt; cap.textContent = text || ''; lb.showModal(); };
+ document.querySelectorAll('.g button').forEach(b => b.addEventListener('click', () => { const i = b.querySelector('img'); open(i.src, i.alt, b.dataset.c); }));
+ document.querySelectorAll('.pics img').forEach(i => i.addEventListener('click', () => open(i.src, i.alt, i.closest('figure').querySelector('figcaption')?.textContent)));
+ lb.querySelector('button').addEventListener('click', () => lb.close());
+ lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+}
+</script>
+</body>
+</html>
